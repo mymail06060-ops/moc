@@ -4,3 +4,12 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+
+# Electronic Import — secrets and local artifacts, never committed
+.env
+.env.*
+!.env.example
+downloads/
+temp/
+playwright-report/
+test-results/
